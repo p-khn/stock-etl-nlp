@@ -1,0 +1,6 @@
+published_at,ticker,headline,source,url,sentiment_label,topic_label,sentiment_score,positive_hits,negative_hits,token_count,top_nouns,top_verbs
+2018-03-24T08:15:00Z,MAYBANK,Maybank profit outlook improves on stronger lending,The Edge,https://example.com/maybank-profit,positive,earnings,0.4,6,0,15,maybank|stronger|profit|outlook|on,lending|improves|posted|improved
+2018-03-24T09:00:00Z,CIMB,CIMB faces regulatory review over compliance controls,The Star,https://example.com/cimb-review,negative,regulation,-0.1667,0,3,18,cimb|review|compliance|faces|regulatory,cooperating
+2018-03-25T10:30:00Z,TENAGA,Tenaga earnings beat expectations as demand improves,Bernama,https://example.com/tenaga-earnings,positive,earnings,0.2222,4,0,18,tenaga|earnings|demand|expectations|as,beat|improves|reported
+2018-03-25T12:00:00Z,PETDAG,Crude prices rise and support PetDag margin outlook,The Edge,https://example.com/petdag-crude,positive,commodity,0.1579,3,0,19,crude|prices|and|petdag|margin,support|rise|improving
+2018-03-25T16:20:00Z,TOPGLOVE,Top Glove shares fall after weak guidance,The Star,https://example.com/topglove-guidance,negative,market_move,-0.1765,0,3,17,after|weak|guidance|top|glove,fall|reacted

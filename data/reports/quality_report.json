@@ -1,0 +1,15 @@
+{
+  "prices": {
+    "input_rows": 11,
+    "duplicates_removed": 1,
+    "valid_rows": 9,
+    "rejected_rows": 1
+  },
+  "news": {
+    "input_rows": 6,
+    "duplicates_removed": 1,
+    "valid_rows": 5,
+    "rejected_rows": 0
+  },
+  "classified_news_rows": 5
+}

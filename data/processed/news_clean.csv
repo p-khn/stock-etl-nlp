@@ -1,0 +1,6 @@
+published_at,ticker,headline,content,source,url,rejection_reason,headline_length,content_length
+2018-03-24T08:15:00Z,MAYBANK,Maybank profit outlook improves on stronger lending,Maybank posted stronger lending growth and improved margins,The Edge,https://example.com/maybank-profit,,51,59
+2018-03-24T09:00:00Z,CIMB,CIMB faces regulatory review over compliance controls,CIMB said it is cooperating with regulators after a compliance review,The Star,https://example.com/cimb-review,,53,69
+2018-03-25T10:30:00Z,TENAGA,Tenaga earnings beat expectations as demand improves,Tenaga reported better earnings and stronger electricity demand in the quarter,Bernama,https://example.com/tenaga-earnings,,52,78
+2018-03-25T12:00:00Z,PETDAG,Crude prices rise and support PetDag margin outlook,Higher crude prices and improving retail demand may support PetDag performance,The Edge,https://example.com/petdag-crude,,51,78
+2018-03-25T16:20:00Z,TOPGLOVE,Top Glove shares fall after weak guidance,Investors reacted negatively after weak guidance and softer export demand,The Star,https://example.com/topglove-guidance,,41,73

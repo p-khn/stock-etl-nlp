@@ -1,0 +1,6 @@
+{
+  "benchmark_rows": 5500,
+  "naive_seconds": 0.0426,
+  "vectorized_seconds": 0.0152,
+  "improvement_pct": 64.29
+}

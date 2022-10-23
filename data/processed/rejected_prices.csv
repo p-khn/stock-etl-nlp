@@ -1,0 +1,2 @@
+trade_date,ticker,company_name,open_price,high_price,low_price,close_price,volume,market,rejection_reason
+2018-03-25 00:00:00+00:00,INVALID,Invalid Bhd,-1.0,0.5,0.1,0.4,1000,BURSA,non_positive_price;
