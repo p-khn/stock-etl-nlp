@@ -1,0 +1,6 @@
+trade_date,ticker,company_name,open,high,low,close,volume,market
+2018-03-24, MAYBANK ,Malayan Banking Bhd,"10.02","10.18","9.98","10.15","1,250,000",BURSA
+24/03/2018,CIMB,CIMB Group Holdings Bhd,6.58,6.66,6.54,6.61,980000,BURSA
+2018/03/24,TENAGA,Tenaga Nasional Bhd,13.40,13.62,13.32,13.55,740000,BURSA
+2018-03-24,PETDAG,Petronas Dagangan Bhd,20.50,20.70,20.30,20.68,190000,BURSA
+2018-03-24, MAYBANK ,Malayan Banking Bhd,"10.02","10.18","9.98","10.15","1,250,000",BURSA
