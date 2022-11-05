@@ -1,0 +1,11 @@
+services:
+  stock-etl:
+    build: .
+    volumes:
+      - ./data:/app/data
+    command: >
+      python -m stock_etl.cli run-pipeline
+      --prices-glob sample_data/raw/prices/*.csv
+      --news-glob sample_data/raw/news/*.csv
+      --output-dir data/processed
+      --db-path data/warehouse/market_data.sqlite
