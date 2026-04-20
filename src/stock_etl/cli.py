@@ -17,7 +17,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     run_parser = subparsers.add_parser("run-pipeline", help="Run the ETL + NLP pipeline")
     run_parser.add_argument("--prices-glob", required=True)
-    run_parser.add_argument("--news-glob", required=True)
+    run_parser.add_argument("--news-glob", required=False)
     run_parser.add_argument("--output-dir", default="data/processed")
     run_parser.add_argument("--db-path", default="data/warehouse/market_data.sqlite")
     run_parser.add_argument("--report-dir", default="data/reports")
